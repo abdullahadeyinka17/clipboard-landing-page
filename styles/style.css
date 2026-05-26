@@ -1,0 +1,377 @@
+@import url(global.css);
+@import url(variable.css);
+
+.logo {
+    background-image: url('../images/bg-header-desktop.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+}
+
+.logo img {
+    display: block;
+    margin: 0 auto;
+    width: 90px;
+    margin-bottom: 40px;
+    margin-top: 50px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 50px;
+    max-width: 600px;
+    text-align: center;
+    line-height: 25px;
+}
+
+.hero .button {
+    gap: 30px;
+}
+
+.snippet {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.snippet h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.snippet p {
+    font-size: 16px;
+    margin-bottom: 50px;
+    max-width: 600px;
+    line-height: 25px;
+    text-align: center;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.search img {
+    margin-left: -50px;
+}
+
+.search-child {
+    margin-left: 100px;
+    max-width: 400px;
+    margin-top: 20px;
+    margin-right: 70px;
+}
+
+.search-child h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.search-child p {
+    font-size: 16px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+.access {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.access h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.access p {
+    font-size: 16px;
+    max-width: 600px;
+    text-align: center;
+    line-height: 25px;
+}
+
+.access img {
+    margin-top: 100px;
+}
+
+.workflow {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.workflow h2 {
+    font-size: 30px;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+.workflow p {
+    font-size: 16px;
+    text-align: center;
+}
+
+.workflow-pill {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 100px;
+}
+
+.workflow-pill .blacklist {
+    max-width: 300px;
+    align-items: center;
+    text-align: center;
+}
+
+.workflow-pill .blacklist img {
+    margin-bottom: 30px;
+}
+
+.workflow-pill .blacklist h4 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.workflow-pill .blacklist p {
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.workflow-pill .text {
+    max-width: 300px;
+    align-items: center;
+    text-align: center;
+}
+
+.workflow-pill .text img {
+    margin-bottom: 30px;
+}
+
+.workflow-pill .text h4 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.workflow-pill .text p {
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.workflow-pill .preview {
+    max-width: 300px;
+    align-items: center;
+    text-align: center;
+}
+
+.workflow-pill .preview img {
+    margin-bottom: 30px;
+}
+
+.workflow-pill .preview h4 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.workflow-pill .preview p {
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.images {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 100px;
+}
+
+.clipboard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.clipboard h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.clipboard p {
+    font-size: 16px;
+    max-width: 600px;
+    text-align: center;
+    line-height: 25px;
+    margin-bottom: 30px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border: none;
+    background-color: rgb(247, 237, 237);
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.clipboard-logo {
+    width: 40px;
+    margin-right: 200px;
+}
+
+.footer-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 300px;
+}
+
+.footer-link a {
+    text-decoration: none;
+    color: var(--Grey);
+    font-size: 14px;
+}
+
+.social-media {
+    margin-left: auto;
+}
+
+.social-media img {
+    gap: 20px;
+    margin-right: 10px;
+    width: 20px;
+}
+
+
+@media (max-width: 768px) {
+
+.logo {
+    background-image: url('../images/bg-header-mobile.png');
+    }
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+}
+
+.hero h2,
+.hero p {
+    text-align: center;
+}
+
+.hero, .button {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.snippet {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 100%;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.snippet h2,
+.snippet p {
+    text-align: center;
+}
+
+.search {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.search img {
+    width: 250px;
+    margin-left: 20px;
+}
+
+.search-child {
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-right: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-child h3 p {
+    text-align: center;
+}
+
+.workflow-pill {
+    flex-direction: column;
+    gap: 40px;
+}
+
+.images {
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+
+
+.clipboard-logo {
+    margin-right: 0;
+}
+
+.social-media {
+    margin-left: 0;
+}
+
+
+}
+
+
+
+
